@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2c5aa0">
+    <link rel="icon" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>TechStore</h1>
+
+        <nav>
+
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="about.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="todo/index.html">ToDo</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h2>О магазине</h2>
+
+        <p>
+            TechStore — это небольшой магазин компьютерной техники.
+        </p>
+
+        <p>
+            Мы продаем ноутбуки, компьютеры, игровые аксессуары и комплектующие.
+        </p>
+
+        <p>
+            Наш магазин работает с 2020 года.
+        </p>
+
+        <h2>Наши преимущества</h2>
+
+        <ul>
+
+            <li>Большой выбор товаров</li>
+
+            <li>Доступные цены</li>
+
+            <li>Гарантия качества</li>
+
+            <li>Быстрая доставка</li>
+
+            <li>Вежливые сотрудники</li>
+
+        </ul>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 TechStore</p>
+
+    </footer>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+                .then(() => console.log('Service worker зарегистрирован'))
+                .catch((err) => console.log('Ошибка регистрации service worker:', err));
+        }
+    </script>
+
+</body>
+
+</html>
